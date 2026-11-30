@@ -6,19 +6,19 @@ This changelog lists PyPI package releases for the `fivetran-connector-sdk` pack
 
 ### fivetran-connector-sdk [`3.1.3`](https://pypi.org/project/fivetran-connector-sdk/3.1.3/)
 
-- Removed support for Python 3.10, which has reached end of life. The `--python-version` option of the [`fivetran deploy`](/docs/connector-sdk/getting-started/connector-sdk-commands#fivetrandeploy) command no longer accepts `3.10`. Use Python 3.11 or later. For more information, see [Python version support](/docs/connector-sdk/getting-started/how-to-install-connector-sdk#pythonversionsupport).
-- Added the `--start-sync` flag to the [`fivetran deploy`](/docs/connector-sdk/getting-started/connector-sdk-commands#fivetrandeploy) command. Use it to start syncing the connection right after it is created or updated, instead of leaving it paused.
-- Added support for configuration fields in [record and replay regression testing](/docs/connector-sdk/testing/regression-testing).
-- Logs written during a connection setup test now include the `test_name` key in the `message_data` column of the [`CONNECTOR_SDK_LOG` table](/docs/logs/fivetran-platform/table-reference#connectorsdklogtable), so you can [find your setup test logs](/docs/logs/troubleshooting/connection-setup-test-logs) in the Fivetran Platform Connector.
-- The [`fivetran init`](/docs/connector-sdk/getting-started/connector-sdk-commands#fivetraninit) command now lets you update the Fivetran Connector SDK plugin from the setup menu if it is already installed for your [AI coding agent](/docs/connector-sdk/getting-started/connector-sdk-commands#aicodingagentsetup).
+- Removed support for Python 3.10, which has reached end of life. The `--python-version` option of the [`fivetran deploy`](https://fivetran.com/docs/connector-sdk/getting-started/connector-sdk-commands#fivetrandeploy) command no longer accepts `3.10`. Use Python 3.11 or later. For more information, see [Python version support](https://fivetran.com/docs/connector-sdk/getting-started/how-to-install-connector-sdk#pythonversionsupport).
+- Added the `--start-sync` flag to the [`fivetran deploy`](https://fivetran.com/docs/connector-sdk/getting-started/connector-sdk-commands#fivetrandeploy) command. Use it to start syncing the connection right after it is created or updated, instead of leaving it paused.
+- Added support for configuration fields in [record and replay regression testing](https://fivetran.com/docs/connector-sdk/testing/regression-testing).
+- Logs written during a connection setup test now include the `test_name` key in the `message_data` column of the [`CONNECTOR_SDK_LOG` table](https://fivetran.com/docs/logs/fivetran-platform/table-reference#connectorsdklogtable), so you can [find your setup test logs](https://fivetran.com/docs/logs/troubleshooting/connection-setup-test-logs) in the Fivetran Platform Connector.
+- The [`fivetran init`](https://fivetran.com/docs/connector-sdk/getting-started/connector-sdk-commands#fivetraninit) command now lets you update the Fivetran Connector SDK plugin from the setup menu if it is already installed for your [AI coding agent](https://fivetran.com/docs/connector-sdk/getting-started/connector-sdk-commands#aicodingagentsetup).
 - Updated `cryptography` to version 50.0.2 to fix a security vulnerability.
 - Minor enhancements and improvements.
 
 ### fivetran-connector-sdk [`3.1.2`](https://pypi.org/project/fivetran-connector-sdk/3.1.2/)
 
 - Added support for Cursor CLI to the [AI coding agents](/docs/connector-sdk/getting-started/connector-sdk-commands#aicodingagentsetup).
-- Added support for Python 3.15 in the CLI. For more information about supported Python versions, see [Python version support](/docs/connector-sdk/getting-started/how-to-install-connector-sdk#pythonversionsupport).
-- Added support for configuration fields in [record and replay regression testing](/docs/connector-sdk/testing/regression-testing).
+- Added support for Python 3.15 in the CLI. For more information about supported Python versions, see [Python version support](https://fivetran.com/docs/connector-sdk/getting-started/how-to-install-connector-sdk#pythonversionsupport).
+- Added support for configuration fields in [record and replay regression testing](https://fivetran.com/docs/connector-sdk/testing/regression-testing).
 - Updated `grpcio` to version 1.80.1.
 - Minor enhancements and improvements.
 
